@@ -5,7 +5,7 @@ import { OG_LOCALE } from "@/lib/i18n/locales";
 import { SITE_ORIGIN } from "@/lib/i18n/routing";
 import { siteScope } from "@/lib/i18n/scopes/site";
 import { getPaginatedNacebelCodes } from "@/lib/nacebelData";
-import { ogImagesFor, pageMetadata } from "@/lib/site-metadata";
+import { CC_BY_4_0, ogImagesFor, pageMetadata } from "@/lib/site-metadata";
 import { dataset, website } from "@ingram-tech/nk-seo";
 import { JsonLd } from "@ingram-tech/nk-seo/components";
 import type { Metadata } from "next";
@@ -64,7 +64,7 @@ const datasetJsonLd = dataset({
 	inLanguage: ["nl", "fr", "en", "de"],
 	keywords: ["NACE-BEL", "NACE", "economic activity", "Belgium", "classification"],
 	isAccessibleForFree: true,
-	license: `${SITE_ORIGIN}/about`,
+	license: CC_BY_4_0,
 	creator: publisher,
 	distribution: [
 		{

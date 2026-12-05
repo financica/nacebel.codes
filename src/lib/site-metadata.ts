@@ -7,6 +7,9 @@ import { siteScope } from "@/lib/i18n/scopes/site";
 
 const siteName = "NACE-BEL 2025 Codes";
 
+/** The licence both Dataset JSON-LD blocks (free API and paid download) declare. */
+export const CC_BY_4_0 = "https://creativecommons.org/licenses/by/4.0/";
+
 /**
  * The page-metadata factory. Handing it `routing` is what makes every page emit
  * the whole locale cluster — one `alternates.languages` entry per locale plus

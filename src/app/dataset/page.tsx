@@ -16,7 +16,7 @@ import { getUrlLocale, resolveLocale } from "@/lib/i18n/locale";
 import { OG_LOCALE } from "@/lib/i18n/locales";
 import { canonicalUrl } from "@/lib/i18n/routing";
 import { siteScope } from "@/lib/i18n/scopes/site";
-import { ogImagesFor, pageMetadata } from "@/lib/site-metadata";
+import { CC_BY_4_0, ogImagesFor, pageMetadata } from "@/lib/site-metadata";
 
 const pageDescription =
 	"Every NACE-BEL 2025 code with its explanatory note, in four languages, as CSV, JSON and Excel. One row per code.";
@@ -74,6 +74,7 @@ export default async function DatasetPage() {
 			"classification",
 		],
 		isAccessibleForFree: false,
+		license: CC_BY_4_0,
 		creator: { name: "Ingram Technologies", url: "https://ingram.tech" },
 		extra: {
 			offers: {
