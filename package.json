@@ -39,7 +39,7 @@
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@ingram-tech/nk-dev": "^0.25.0",
+		"@ingram-tech/nk-dev": "^0.28.0",
 		"@types/node": "^26.6.11",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
