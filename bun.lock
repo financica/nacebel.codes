@@ -7,13 +7,13 @@
       "dependencies": {
         "@base-ui/react": "^1.9.0",
         "@financica/nace-codes": "^3.1.0",
-        "@ingram-tech/nk-billing": "^0.4.0",
+        "@ingram-tech/nk-billing": "^0.5.0",
         "@ingram-tech/nk-email": "^0.6.2",
         "@ingram-tech/nk-forms": "^0.4.2",
         "@ingram-tech/nk-i18n": "^0.6.3",
         "@ingram-tech/nk-seo": "^0.11.0",
         "@ingram-tech/nk-themes": "^0.3.1",
-        "@stripe/react-stripe-js": "^7.1.0",
+        "@stripe/react-stripe-js": "^8.0.0",
         "@stripe/stripe-js": "^10.5.0",
         "@tailwindcss/postcss": "^4.3.5",
         "class-variance-authority": "^0.7.1",
@@ -152,7 +152,7 @@
 
     "@img/sharp-win32-x64": ["@img/sharp-win32-x64@0.35.6", "", { "os": "win32", "cpu": "x64" }, "sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ=="],
 
-    "@ingram-tech/nk-billing": ["@ingram-tech/nk-billing@0.4.0", "", { "dependencies": { "stripe": "^23.0.0", "zod": "^4.6.4" } }, "sha512-eikRwf0WP2ylcRW/mCtth/LiOecX6j6xSuZ3lOabS5OdKWixjawGuUZ8jeGe1z2in5Dm0OV4UTkx3kwbijQNmA=="],
+    "@ingram-tech/nk-billing": ["@ingram-tech/nk-billing@0.5.0", "", { "dependencies": { "stripe": "^23.2.0", "zod": "^4.6.7" } }, "sha512-saHqgghYJeLM+GhJcwCH0bp29U6uiZuoEeAZYvN/ClkqJBGvzOLfK5a4hJNVNobt4pyk7Vceup3MIAAmJxQrIw=="],
 
     "@ingram-tech/nk-dev": ["@ingram-tech/nk-dev@0.28.0", "", { "dependencies": { "@ast-grep/cli": "^0.51.3", "@testing-library/dom": "^10.4.2", "@testing-library/jest-dom": "^8.0.0", "jsdom": "^31.0.1", "knip": "^6.49.0", "oxfmt": "^0.80.0", "oxlint": "^1.95.0", "oxlint-tsgolint": "^7.0.2009", "vitest": "^5.1.2" }, "bin": { "nk": "bin/nk.js", "nextkit-format-staged": "bin/format-staged.mjs" } }, "sha512-J/McJnS9F6iPTw+aLbcUVZaIb+p5eC13bCrw/URzSFexXClk1c2hKR0HFZkX8vX+gGDfgU3tChoaqdQvQyZH1A=="],
 
@@ -422,7 +422,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@stripe/react-stripe-js": ["@stripe/react-stripe-js@7.1.0", "", { "dependencies": { "prop-types": "^15.7.2" }, "peerDependencies": { "@stripe/stripe-js": ">=10.3.0 <11.0.0", "react": ">=16.8.0 <20.0.0", "react-dom": ">=16.8.0 <20.0.0" } }, "sha512-ehXa04HVJ8j/tPy1hQW9gdgLGY4o1msb7C5Rasd0LpLMiqY9VJIyuLAI6eUUXkeFvgbv6+5kulyNgHoR4FrRfg=="],
+    "@stripe/react-stripe-js": ["@stripe/react-stripe-js@8.0.0", "", { "dependencies": { "prop-types": "^15.7.2" }, "peerDependencies": { "@stripe/stripe-js": ">=10.3.0 <11.0.0", "react": ">=16.8.0 <20.0.0", "react-dom": ">=16.8.0 <20.0.0" } }, "sha512-8ygdInpm78TRcndxOtz1jCncXcqwrIDfS18G+WHDC2oIePVyrDqUlKqKe+1nC947E2j3C0mPI6Ilbsxd6UNHIA=="],
 
     "@stripe/stripe-js": ["@stripe/stripe-js@10.5.0", "", {}, "sha512-gqWxMPhiu7YcrQKFYbHsZr8m0Ws0kgp8Xtts55lzfCpfksnJVy/vVjF/o7H0RI3y5b9ldPi3aRrZWK4j8mpaag=="],
 
